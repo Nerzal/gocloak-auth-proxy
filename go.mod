@@ -4,7 +4,7 @@ go 1.27.0
 
 require (
 	github.com/Nerzal/gocloak/v15 v15.1.0
-	github.com/golang-jwt/jwt/v5 v5.3.1
+	github.com/golang-jwt/jwt/v5 v5.4.0
 )
 
 require (
